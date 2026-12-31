@@ -35,12 +35,12 @@ const Login = () => {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <Card className="w-full max-w-md">
-        <CardHeader>
-          <CardTitle className="text-center">Login</CardTitle>
+      <Card className="w-full max-w-sm">
+        <CardHeader className="p-5 pb-3">
+          <CardTitle className="text-center text-xl">Login</CardTitle>
         </CardHeader>
-        <CardContent>
-          <form onSubmit={handleSubmit} className="space-y-4">
+        <CardContent className="px-5 pb-5">
+          <form onSubmit={handleSubmit} className="space-y-3">
             {error && <p className="text-red-500 text-sm">{error}</p>}
             
             <div>
@@ -69,15 +69,7 @@ const Login = () => {
             </Button>
           </form>
           
-          <div className="mt-4 text-sm text-muted-foreground">
-            <p>Demo Credentials:</p>
-            <ul className="list-disc pl-5 mt-1 space-y-1">
-              <li>Email: vebs@email.com</li>
-              <li>Password: 123456</li>
-            </ul>
-          </div>
-          
-          <div className="mt-4 text-center text-sm">
+          <div className="mt-3 text-center text-sm">
             Don't have an account?{" "}
             <Link to="/signup" className="text-primary hover:underline">
               Sign up
