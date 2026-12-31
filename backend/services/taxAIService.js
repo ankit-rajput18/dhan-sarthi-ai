@@ -147,7 +147,7 @@ async function generateAITaxInsights(userId, userName = 'User') {
     const userMemory = await UserMemory.getOrCreate(userId);
 
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.8,
         maxOutputTokens: 1024,
@@ -246,7 +246,7 @@ async function chatWithTaxAI(userId, userMessage, userName = 'User') {
     const newRegimeCalc = calculateTaxLiability(user.profile, { ...user.taxProfile, taxRegime: 'new' });
 
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.7,
         maxOutputTokens: 800,

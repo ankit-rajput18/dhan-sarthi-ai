@@ -359,7 +359,7 @@ Priority must be: high, medium, or low`;
 
     // Generate recommendation
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.8,
         maxOutputTokens: 1024,

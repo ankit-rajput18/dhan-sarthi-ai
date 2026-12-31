@@ -328,7 +328,7 @@ async function getAIResponse(userId, userMessage, userName = 'User') {
 
     // Initialize Gemini model (using 2.5 Flash - free tier)
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.7,
         topP: 0.95,
@@ -454,7 +454,7 @@ async function generateInsights(userId, userName = 'User') {
     await userMemory.save();
 
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.7,
         maxOutputTokens: 512,

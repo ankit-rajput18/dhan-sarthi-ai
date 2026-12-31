@@ -118,7 +118,7 @@ router.get('/ai-explain/:id', auth, async (req, res) => {
 
     // Create AI prompt
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.7,
         maxOutputTokens: 512,
@@ -974,7 +974,7 @@ router.get('/:id/ai-insights', auth, async (req, res) => {
     const user = await User.findById(req.user._id);
 
     const model = genAI.getGenerativeModel({ 
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       generationConfig: {
         temperature: 0.7,
         maxOutputTokens: 800,
