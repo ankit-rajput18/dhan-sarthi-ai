@@ -120,9 +120,6 @@ const LandingPage = () => {
                     <ArrowRight className="w-4 h-4" />
                   </Button>
                 </Link>
-                <Button variant="outline" size="lg" className="bg-white/10 border-white/20 text-white hover:bg-white/20">
-                  Watch Demo
-                </Button>
               </div>
             </div>
             <div className="animate-scale-in">
@@ -174,9 +171,12 @@ const LandingPage = () => {
           
           <div className="mobile-grid">
             {features.map((feature, index) => (
-              <Card key={index} className="shadow-card border-0 p-6 sm:p-8 hover:shadow-float transition-all duration-300">
+              <Card
+                key={index}
+                className="group shadow-card border-0 p-6 sm:p-8 hover:animate-float hover:shadow-float hover:scale-105 active:scale-95 transition-all duration-300 ease-out cursor-pointer"
+              >
                 <CardContent className="p-0">
-                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 ease-out">
                     <feature.icon className="w-6 h-6 text-primary" />
                   </div>
                   <h3 className="mobile-subtitle font-semibold mb-2">{feature.title}</h3>

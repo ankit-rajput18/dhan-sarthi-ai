@@ -22,10 +22,13 @@ const FeatureCard = ({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.6, delay }}
-      whileHover={{ y: -8, scale: 1.02 }}
+      whileHover={{ y: -10, scale: 1.05 }}
+      whileTap={{ scale: 0.97 }}
       className="group"
     >
-      <div className="h-full glass-card rounded-2xl p-6 sm:p-8 shadow-light hover:shadow-light-hover transition-all duration-300 border border-border/50 bg-card/50 backdrop-blur-sm">
+      <div
+        className="h-full glass-card rounded-2xl p-6 sm:p-8 shadow-light hover:shadow-light-hover hover:animate-float transition-all duration-300 border border-border/50 bg-card/50 backdrop-blur-sm cursor-pointer"
+      >
         <motion.div
           className={`w-14 h-14 sm:w-16 sm:h-16 bg-gradient-to-br ${gradient} rounded-2xl flex items-center justify-center mb-4 sm:mb-6 shadow-light group-hover:shadow-light-hover group-hover:scale-110 transition-all duration-300`}
         >

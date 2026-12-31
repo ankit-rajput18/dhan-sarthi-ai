@@ -39,7 +39,7 @@ export default function DashboardLayout({ children }: DashboardLayoutProps) {
         
         <div className="flex-1 flex flex-col">
           {/* Header */}
-          <header className="h-14 sm:h-16 border-b border-border bg-surface/50 backdrop-blur-sm sticky top-0 z-40 flex items-center justify-between mobile-container">
+          <header className="h-14 sm:h-16 border-b border-border bg-surface sm:bg-surface/50 sm:backdrop-blur-sm sticky top-0 z-40 flex items-center justify-between mobile-container">
             <div className="flex items-center space-x-2 sm:space-x-4">
               <SidebarTrigger className="lg:hidden" />
               <div className="hidden md:flex items-center space-x-2 max-w-sm">
